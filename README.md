@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="packaging/com.mudlej.wrappings.svg" width="110" alt="Wrappings logo"/>
+<img src="https://cdn.jsdelivr.net/gh/mudlej/wrappings@eaf2ff3520166d707372f5746768ea9628ab5e20/packaging/com.mudlej.wrappings.svg" width="110" alt="Wrappings logo"/>
 
 # Wrappings
 
@@ -18,7 +18,7 @@ Run your Linux desktop apps in sandboxes, set up in a window. Made by [Mudlej](h
 > ## Wrappings is still under development
 > **Use it at your own responsibility.** Things can break or change between versions, so keep a backup of anything important.
 
-<img src="docs/screenshots/list-and-settings.png" width="100%" alt="The list of sandboxed apps in Wrappings, next to the settings of one of them">
+<img src="https://cdn.jsdelivr.net/gh/mudlej/wrappings@eaf2ff3520166d707372f5746768ea9628ab5e20/docs/screenshots/list-and-settings.png" width="100%" alt="The list of sandboxed apps in Wrappings, next to the settings of one of them">
 
 A sandboxed app has a home folder of its own. It cannot see your files, your other apps or your sign-ins unless you allow it.
 
