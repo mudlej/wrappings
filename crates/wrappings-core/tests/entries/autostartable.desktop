@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Autostartable
+Exec=/usr/bin/agent %f
+Hidden=true
+X-GNOME-Autostart-enabled=false

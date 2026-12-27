@@ -1,0 +1,31 @@
+schema_version = 1
+windowing = "wayland"
+gpu = true
+audio = true
+
+[launch]
+executable = "/usr/bin/obsidian"
+flags = ["--ozone-platform-hint=auto", "--enable-features=WaylandWindowDecorations"]
+
+[network]
+mode = "isolated"
+
+[portals]
+grants = ["file_chooser", "file_transfer", "open_uri", "settings"]
+
+[dbus.session]
+talk = ["org.freedesktop.secrets"]
+
+[desktop]
+generate = true
+shadow_source = true
+source = "/usr/share/applications/obsidian.desktop"
+
+[preset]
+name = "obsidian"
+version = 2
+display_name = "Obsidian"
+summary = "Markdown notes. Add your vault directory before first launch, this preset does not guess where it is."
+executable_candidates = ["/opt/Obsidian/obsidian", "/usr/lib/obsidian/obsidian"]
+desktop_candidates = ["/usr/share/applications/md.obsidian.Obsidian.desktop"]
+uncertain = ["no vault directory is bound, because a guess would open an empty vault, add yours before the first launch", "--ozone-platform-hint=auto is confirmed by production launchers and not in the Chromium source, --ozone-platform=wayland is the confirmed form if a window never appears"]

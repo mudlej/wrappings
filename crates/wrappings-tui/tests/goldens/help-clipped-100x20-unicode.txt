@@ -1,0 +1,20 @@
+│                   ┌ keys ────────────────────────────────────────────────────┐                   │
+│                   │                                                          │                   │
+│                   │ e  edit this instance in your editor                     █                   │
+│                   │ r  run it                                                █                   │
+│                   │ s  stop it                                               █                   │
+│                   │ n  create a new instance                                 █                   │
+│                   │ x  delete it and everything it owns                      █                   │
+│                   │ l  the launchers menu                                    █                   │
+│                   │ b  audit its bus traffic, which launches it again        █                   │
+│                   │ t  the presets menu                                      █                   │
+│                   │ c  clear the document grants it accumulated              █                   │
+│                   │ m  adopt what an existing bubblejail setup holds         █                   │
+│                   │ R  read everything again                                 █                   │
+│                   │ ?  this list                                             █                   │
+│                   │ q  leave, running instances keep running                 █                   │
+│                   │                                                          │                   │
+│                   │ j k g G page tab arrows  move, and / filters by name     │                   │
+│                   │                                                          │                   │
+│                   │ d  the last launch was degraded                          │                   │
+│                   └──────────────────────────────────────────────────────────┘                   │

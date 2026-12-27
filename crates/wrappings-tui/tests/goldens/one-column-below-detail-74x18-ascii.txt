@@ -1,0 +1,18 @@
++ librewolf -------------------------------------------------------+
+| preset  none                                                     |
+| window  wayland                                                  |
+| net     full  ! host loopback reachable                          |
+| audio   on, including the microphone                             |
+| camera  off                                                      |
+| picker  portal and document bridge                               |
++ attention -------------------------------------------------------+
+|  d  the last launch could not reach the camera portal            |
+|  p  filesystem changed, restart the instance to apply            |
++ paths -----------------------------------------------------------+
+| rw  ~/Downloads                                                  |
+| ro  ~/dev/projects/wrappings/crates/wrappings-core/src           |
+| ro  ~/Music                                                      |
+|                                                                  |
+|                                                                  |
++------------------------------------------------------------------+
+ [tab] instances  [e]dit  [r]un  [?] keys  [q]uit

@@ -1,0 +1,25 @@
+schema_version = 1
+windowing = "wayland"
+
+[launch]
+executable = "/usr/bin/keepassxc"
+
+[portals]
+grants = ["file_chooser", "file_transfer", "open_uri", "settings", "notification"]
+
+[dbus.session]
+talk = ["org.freedesktop.Notifications", "org.freedesktop.ScreenSaver", "org.kde.StatusNotifierWatcher"]
+
+[desktop]
+generate = true
+shadow_source = true
+source = "/usr/share/applications/org.keepassxc.KeePassXC.desktop"
+
+[preset]
+name = "keepassxc"
+version = 2
+display_name = "KeePassXC"
+summary = "Password manager. No network and it does not serve secrets to other applications, so copy from it rather than integrating with it."
+executable_candidates = ["/usr/bin/keepassxc-cli"]
+desktop_candidates = ["/usr/share/applications/keepassxc.desktop"]
+uncertain = ["its own packaging owns org.freedesktop.secrets and this preset deliberately does not, so it is a password manager you copy from rather than a credential server for other applications"]

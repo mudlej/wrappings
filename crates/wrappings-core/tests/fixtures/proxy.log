@@ -1,0 +1,258 @@
+C1: -> org.freedesktop.DBus call org.freedesktop.DBus.Hello at /org/freedesktop/DBus
+C-65536: -> org.freedesktop.DBus fake wildcarded AddMatch for org.mozilla.firefox
+C-65535: -> org.freedesktop.DBus fake AddMatch for org.example.Noisy
+C-65534: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65533: -> org.freedesktop.DBus fake AddMatch for org.freedesktop.portal.Desktop
+C-65532: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+C-65531: -> org.freedesktop.DBus fake ListNames
+B1: <- org.freedesktop.DBus return from C1
+B2: <- org.freedesktop.DBus signal org.freedesktop.DBus.NameAcquired at /org/freedesktop/DBus
+B3: <- org.freedesktop.DBus return from C-65536
+*SKIPPED*
+B4: <- org.freedesktop.DBus return from C-65535
+*SKIPPED*
+B5: <- org.freedesktop.DBus return from C-65534
+*SKIPPED*
+B6: <- org.freedesktop.DBus return from C-65533
+*SKIPPED*
+B7: <- org.freedesktop.DBus return from C-65532
+*SKIPPED*
+B8: <- org.freedesktop.DBus return from C-65531
+C-65530: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.DBus
+C-65529: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65528: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+*SKIPPED*
+B9: <- org.freedesktop.DBus return from C-65530
+*SKIPPED*
+B10: <- org.freedesktop.DBus return from C-65529
+*SKIPPED*
+B11: <- org.freedesktop.DBus return from C-65528
+*SKIPPED*
+C1: -> org.freedesktop.DBus call org.freedesktop.DBus.Hello at /org/freedesktop/DBus
+C-65536: -> org.freedesktop.DBus fake wildcarded AddMatch for org.mozilla.firefox
+C-65535: -> org.freedesktop.DBus fake AddMatch for org.example.Noisy
+C-65534: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65533: -> org.freedesktop.DBus fake AddMatch for org.freedesktop.portal.Desktop
+C-65532: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+C-65531: -> org.freedesktop.DBus fake ListNames
+B1: <- org.freedesktop.DBus return from C1
+B2: <- org.freedesktop.DBus signal org.freedesktop.DBus.NameAcquired at /org/freedesktop/DBus
+B3: <- org.freedesktop.DBus return from C-65536
+*SKIPPED*
+B4: <- org.freedesktop.DBus return from C-65535
+*SKIPPED*
+B5: <- org.freedesktop.DBus return from C-65534
+*SKIPPED*
+B6: <- org.freedesktop.DBus return from C-65533
+*SKIPPED*
+B7: <- org.freedesktop.DBus return from C-65532
+*SKIPPED*
+B8: <- org.freedesktop.DBus return from C-65531
+C-65530: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.DBus
+C-65529: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65528: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+*SKIPPED*
+C2: -> org.freedesktop.portal.Desktop call org.freedesktop.DBus.Introspectable.Introspect at /org/freedesktop/portal/desktop
+*DENIED* (ping)
+B9: <- org.freedesktop.DBus return from C-65530
+*SKIPPED*
+B10: <- org.freedesktop.DBus return from C-65529
+*SKIPPED*
+B11: <- org.freedesktop.DBus return from C-65528
+*SKIPPED*
+B12: <- (no sender) return from C2
+*REWRITTEN*
+C3: -> org.freedesktop.portal.Desktop call org.freedesktop.portal.FileChooser.OpenFile at /org/freedesktop/portal/desktop
+B3: <- :1.0 return from C3
+C1: -> org.freedesktop.DBus call org.freedesktop.DBus.Hello at /org/freedesktop/DBus
+C-65536: -> org.freedesktop.DBus fake wildcarded AddMatch for org.mozilla.firefox
+C-65535: -> org.freedesktop.DBus fake AddMatch for org.example.Noisy
+C-65534: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65533: -> org.freedesktop.DBus fake AddMatch for org.freedesktop.portal.Desktop
+C-65532: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+C-65531: -> org.freedesktop.DBus fake ListNames
+B1: <- org.freedesktop.DBus return from C1
+B2: <- org.freedesktop.DBus signal org.freedesktop.DBus.NameAcquired at /org/freedesktop/DBus
+B3: <- org.freedesktop.DBus return from C-65536
+*SKIPPED*
+B4: <- org.freedesktop.DBus return from C-65535
+*SKIPPED*
+B5: <- org.freedesktop.DBus return from C-65534
+*SKIPPED*
+B6: <- org.freedesktop.DBus return from C-65533
+*SKIPPED*
+B7: <- org.freedesktop.DBus return from C-65532
+*SKIPPED*
+B8: <- org.freedesktop.DBus return from C-65531
+C-65530: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.DBus
+C-65529: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65528: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+*SKIPPED*
+C2: -> org.freedesktop.portal.Desktop call org.freedesktop.DBus.Introspectable.Introspect at /org/freedesktop/portal/desktop
+*DENIED* (ping)
+B9: <- org.freedesktop.DBus return from C-65530
+*SKIPPED*
+B10: <- org.freedesktop.DBus return from C-65529
+*SKIPPED*
+B11: <- org.freedesktop.DBus return from C-65528
+*SKIPPED*
+B12: <- (no sender) return from C2
+*REWRITTEN*
+C3: -> org.freedesktop.portal.Desktop call org.freedesktop.portal.Camera.AccessCamera at /org/freedesktop/portal/desktop
+*DENIED* (ping)
+B13: <- (no sender) return from C3
+*REWRITTEN*
+C1: -> org.freedesktop.DBus call org.freedesktop.DBus.Hello at /org/freedesktop/DBus
+C-65536: -> org.freedesktop.DBus fake wildcarded AddMatch for org.mozilla.firefox
+C-65535: -> org.freedesktop.DBus fake AddMatch for org.example.Noisy
+C-65534: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65533: -> org.freedesktop.DBus fake AddMatch for org.freedesktop.portal.Desktop
+C-65532: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+C-65531: -> org.freedesktop.DBus fake ListNames
+B1: <- org.freedesktop.DBus return from C1
+B2: <- org.freedesktop.DBus signal org.freedesktop.DBus.NameAcquired at /org/freedesktop/DBus
+B3: <- org.freedesktop.DBus return from C-65536
+*SKIPPED*
+B4: <- org.freedesktop.DBus return from C-65535
+*SKIPPED*
+B5: <- org.freedesktop.DBus return from C-65534
+*SKIPPED*
+B6: <- org.freedesktop.DBus return from C-65533
+*SKIPPED*
+B7: <- org.freedesktop.DBus return from C-65532
+*SKIPPED*
+B8: <- org.freedesktop.DBus return from C-65531
+C-65530: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.DBus
+C-65529: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65528: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+*SKIPPED*
+C2: -> org.freedesktop.DBus call org.freedesktop.DBus.RequestName at /org/freedesktop/DBus
+Filtering message due to arg0 org.example.Wanted, policy: 0 (required 3)
+*HIDDEN* (ping)
+B9: <- org.freedesktop.DBus return from C-65530
+*SKIPPED*
+B10: <- org.freedesktop.DBus return from C-65529
+*SKIPPED*
+B11: <- org.freedesktop.DBus return from C-65528
+*SKIPPED*
+B12: <- (no sender) return from C2
+*REWRITTEN*
+C1: -> org.freedesktop.DBus call org.freedesktop.DBus.Hello at /org/freedesktop/DBus
+C-65536: -> org.freedesktop.DBus fake wildcarded AddMatch for org.mozilla.firefox
+C-65535: -> org.freedesktop.DBus fake AddMatch for org.example.Noisy
+C-65534: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65533: -> org.freedesktop.DBus fake AddMatch for org.freedesktop.portal.Desktop
+C-65532: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+C-65531: -> org.freedesktop.DBus fake ListNames
+B1: <- org.freedesktop.DBus return from C1
+B2: <- org.freedesktop.DBus signal org.freedesktop.DBus.NameAcquired at /org/freedesktop/DBus
+B3: <- org.freedesktop.DBus return from C-65536
+*SKIPPED*
+B4: <- org.freedesktop.DBus return from C-65535
+*SKIPPED*
+B5: <- org.freedesktop.DBus return from C-65534
+*SKIPPED*
+B6: <- org.freedesktop.DBus return from C-65533
+*SKIPPED*
+B7: <- org.freedesktop.DBus return from C-65532
+*SKIPPED*
+B8: <- org.freedesktop.DBus return from C-65531
+C-65530: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.DBus
+C-65529: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65528: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+*SKIPPED*
+C2: -> org.freedesktop.DBus call org.freedesktop.DBus.GetNameOwner at /org/freedesktop/DBus
+Filtering message due to arg0 org.gnome.Shell, policy: 0 (required 1)
+B9: <- org.freedesktop.DBus return from C-65530
+*SKIPPED*
+B10: <- org.freedesktop.DBus return from C-65529
+*SKIPPED*
+B11: <- org.freedesktop.DBus return from C-65528
+*SKIPPED*
+B12: <- (no sender) return from C2
+*REWRITTEN*
+C1: -> org.freedesktop.DBus call org.freedesktop.DBus.Hello at /org/freedesktop/DBus
+C-65536: -> org.freedesktop.DBus fake wildcarded AddMatch for org.mozilla.firefox
+C-65535: -> org.freedesktop.DBus fake AddMatch for org.example.Noisy
+C-65534: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65533: -> org.freedesktop.DBus fake AddMatch for org.freedesktop.portal.Desktop
+C-65532: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+C-65531: -> org.freedesktop.DBus fake ListNames
+B1: <- org.freedesktop.DBus return from C1
+B2: <- org.freedesktop.DBus signal org.freedesktop.DBus.NameAcquired at /org/freedesktop/DBus
+B3: <- org.freedesktop.DBus return from C-65536
+*SKIPPED*
+B4: <- org.freedesktop.DBus return from C-65535
+*SKIPPED*
+B5: <- org.freedesktop.DBus return from C-65534
+*SKIPPED*
+B6: <- org.freedesktop.DBus return from C-65533
+*SKIPPED*
+B7: <- org.freedesktop.DBus return from C-65532
+*SKIPPED*
+B8: <- org.freedesktop.DBus return from C-65531
+C-65530: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.DBus
+C-65529: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+C-65528: -> org.freedesktop.DBus fake GetNameOwner for org.freedesktop.portal.Desktop
+*SKIPPED*
+C2: -> all signal org.example.Client.Ping at /org/example
+C1: -> org.freedesktop.DBus call org.freedesktop.DBus.Hello at /org/freedesktop/DBus
+C-65536: -> org.freedesktop.DBus fake AddMatch for org.example.Noisy
+C-65535: -> org.freedesktop.DBus fake GetNameOwner for org.example.Noisy
+B1: <- org.freedesktop.DBus return from C1
+B2: <- org.freedesktop.DBus signal org.freedesktop.DBus.NameAcquired at /org/freedesktop/DBus
+B3: <- org.freedesktop.DBus return from C-65536
+*SKIPPED*
+B4: <- org.freedesktop.DBus return from C-65535
+*SKIPPED*
+C2: -> org.freedesktop.DBus call org.freedesktop.DBus.AddMatch at /org/freedesktop/DBus
+C3: -> org.freedesktop.DBus call org.freedesktop.DBus.StartServiceByName at /org/freedesktop/DBus
+Filtering message due to arg0 org.example.Noisy, policy: 1 (required 2)
+*DENIED* (ping)
+B5: <- org.freedesktop.DBus return from C2
+B6: <- (no sender) return from C3
+*REWRITTEN*
+C4: -> org.freedesktop.DBus call org.freedesktop.DBus.GetNameOwner at /org/freedesktop/DBus
+B7: <- org.freedesktop.DBus return from C4
+C5: -> org.freedesktop.DBus call org.freedesktop.DBus.AddMatch at /org/freedesktop/DBus
+B8: <- org.freedesktop.DBus return from C5
+B9: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B10: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B11: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B12: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B13: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B14: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B15: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B16: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B17: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B18: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B19: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B20: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B21: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B22: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B23: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B24: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B25: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B26: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*
+B27: <- :1.0 signal org.example.Sig.Fired at /org/example
+*FILTERED IN*
+B28: <- :1.0 signal org.freedesktop.portal.Request.Response at /org/freedesktop/portal/desktop/request/1_42/tok
+*FILTERED IN*

@@ -1,0 +1,27 @@
+schema_version = 1
+windowing = "wayland"
+gpu = true
+
+[launch]
+executable = "/usr/bin/bruno"
+flags = ["--ozone-platform-hint=auto", "--enable-features=WaylandWindowDecorations"]
+
+[network]
+mode = "full"
+
+[portals]
+grants = ["file_chooser", "file_transfer", "open_uri", "settings"]
+
+[desktop]
+generate = true
+shadow_source = true
+source = "/usr/share/applications/bruno.desktop"
+
+[preset]
+name = "bruno"
+version = 2
+display_name = "Bruno"
+summary = "API client. Reaches the loopback interface on purpose, and needs your collection directory added before first launch."
+executable_candidates = ["/opt/Bruno/bruno", "/usr/lib/bruno/bruno", "/usr/bin/bruno-bin"]
+desktop_candidates = ["/usr/share/applications/com.usebruno.Bruno.desktop"]
+uncertain = ["no collection directory is bound, add yours before the first launch", "full network is deliberate and is the one preset here that can reach the services on your loopback interface, which is what an API client is for", "--ozone-platform-hint=auto is confirmed by production launchers and not in the Chromium source, --ozone-platform=wayland is the confirmed form if a window never appears"]

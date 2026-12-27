@@ -1,0 +1,32 @@
+schema_version = 1
+windowing = "wayland"
+gpu = true
+audio = true
+
+[launch]
+executable = "/usr/bin/freetube"
+flags = ["--ozone-platform-hint=auto", "--enable-features=WaylandWindowDecorations"]
+
+[network]
+mode = "isolated"
+
+[portals]
+grants = ["file_chooser", "file_transfer", "open_uri", "settings", "inhibit"]
+
+[dbus.session]
+own = ["org.mpris.MediaPlayer2.freetube", "org.mpris.MediaPlayer2.chromium.*"]
+talk = ["org.freedesktop.ScreenSaver", "org.freedesktop.PowerManagement"]
+
+[desktop]
+generate = true
+shadow_source = true
+source = "/usr/share/applications/freetube.desktop"
+
+[preset]
+name = "freetube"
+version = 2
+display_name = "FreeTube"
+summary = "YouTube client. Nothing is written outside the instance, downloads go through the file picker."
+executable_candidates = ["/opt/FreeTube/freetube", "/usr/lib/freetube/freetube"]
+desktop_candidates = ["/usr/share/applications/io.freetubeapp.FreeTube.desktop"]
+uncertain = ["the isolated network mode is this project's choice rather than something FreeTube asked for", "--ozone-platform-hint=auto is confirmed by production launchers and not in the Chromium source, --ozone-platform=wayland is the confirmed form if a window never appears"]

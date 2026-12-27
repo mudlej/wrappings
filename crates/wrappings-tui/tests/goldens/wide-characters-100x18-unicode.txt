@@ -1,0 +1,18 @@
+┌ instances ───────────────┬ documents ───────────────────────────────────────────────────────┐
+│ ▸  documents d           │ preset  none                                                     │
+│                          │ window  wayland                                                  │
+│                          │ net     none                                                     │
+│                          │ audio   off, and the microphone with it                          │
+│                          │ camera  off                                                      │
+│                          │ picker  not granted                                              │
+│                          ├ attention ───────────────────────────────────────────────────────┤
+│                          │  d  文件选择器 could not be reached                              │
+│                          ├ paths ───────────────────────────────────────────────────────────┤
+│                          │ rw  ~/写真                                                       │
+│                          │ ro  ~/文档/项目/设计文档                                         │
+│                          │                                                                  │
+│                          │                                                                  │
+│                          │                                                                  │
+│                          │                                                                  │
+└──────────────────────────┴──────────────────────────────────────────────────────────────────┘
+ [e]dit  [r]un  [l]aunchers  [b]us  [q]uit

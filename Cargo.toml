@@ -1,0 +1,46 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/wrappings-core",
+    "crates/wrappings",
+    "crates/wrappings-agent",
+    "crates/wrappings-tui",
+    "crates/wrappings-gui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+license = "GPL-3.0-or-later"
+publish = false
+
+[workspace.dependencies]
+close_fds = "0.3.2"
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.1.3"
+unicode-width = "0.2.2"
+thiserror = "2.0.19"
+sha2 = "0.11.0"
+seccompiler = { version = "0.5.0", default-features = false }
+rustix = { version = "1.1.4", default-features = false, features = ["std", "fs", "time", "event", "net", "process", "stdio"] }
+anyhow = "1.0.104"
+clap = { version = "4.6.4", features = ["derive"] }
+tempfile = "3.27.0"
+ratatui = "0.30.2"
+wrappings-core = { path = "crates/wrappings-core" }
+wrappings-tui = { path = "crates/wrappings-tui" }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+unreachable_pub = "warn"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+unwrap_used = "deny"
+expect_used = "deny"
+
+[profile.release]
+lto = "thin"
+strip = true

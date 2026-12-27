@@ -1,0 +1,18 @@
++ instances ---------------------+ librewolf -------------------------------------------------------+
+|    android-studio    d         | preset  none                                                     |
+|    brave                       | window  wayland                                                  |
+|    bruno                   a   | net     full  ! host loopback reachable                          |
+|    easyeffects                 | audio   on, including the microphone                             |
+|    freetube                    | camera  off                                                      |
+|    jetbrains-toolbox           | picker  portal and document bridge                               |
+|    keepassxc                   + attention -------------------------------------------------------+
+| >  librewolf         d p       |  d  the last launch could not reach the camera portal            |
+|    obsidian            p       |  p  filesystem changed, restart the instance to apply            |
+|    steam                       + paths -----------------------------------------------------------+
+|    thunderbird                 | rw  ~/Downloads                                                  |
+|    waterfox                    | ro  ~/dev/projects/wrappings/crates/wrappings-core/src           |
+|                                | ro  ~/Music                                                      |
+|                                |                                                                  |
+|                                |                                                                  |
++--------------------------------+------------------------------------------------------------------+
+ [e]dit  [r]un  [l]aunchers  [b]us  [q]uit

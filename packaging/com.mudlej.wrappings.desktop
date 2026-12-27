@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Wrappings
+GenericName=App Sandboxes
+Comment=Choose what each app can reach
+Exec=wrappings-gui
+Icon=com.mudlej.wrappings
+Terminal=false
+Categories=System;Security;
+Keywords=sandbox;bubblejail;bubblewrap;permissions;
+StartupNotify=true

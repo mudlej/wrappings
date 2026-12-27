@@ -1,0 +1,18 @@
+┌ instances ─────────────────────┐
+│    android-studio    d         │
+│    brave                       │
+│    bruno                   a   │
+│    easyeffects                 │
+│    freetube                    │
+│    jetbrains-toolbox           │
+│    keepassxc                   │
+│ ▸  librewolf         d p       │
+│    obsidian            p       │
+│    steam                       │
+│    thunderbird                 │
+│    waterfox                    │
+│                                │
+│                                │
+│                                │
+└────────────────────────────────┘
+ [tab] detail  [e]dit  [r]un  [?] keys  [q]uit

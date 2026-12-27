@@ -1,0 +1,22 @@
+schema_version = 1
+windowing = "wayland"
+
+[launch]
+executable = "/usr/bin/pdfarranger"
+
+[portals]
+grants = ["file_chooser", "file_transfer", "open_uri", "settings", "print"]
+
+[desktop]
+generate = true
+shadow_source = true
+source = "/usr/share/applications/com.github.jeromerobert.pdfarranger.desktop"
+
+[preset]
+name = "pdfarranger"
+version = 2
+display_name = "PDF Arranger"
+summary = "Rearranges PDF pages. No network, and files arrive through the file picker."
+executable_candidates = ["/usr/bin/pdfarranger-git"]
+desktop_candidates = ["/usr/share/applications/pdfarranger.desktop"]
+uncertain = ["no network, which matches the packaging"]

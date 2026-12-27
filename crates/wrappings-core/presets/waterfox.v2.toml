@@ -1,0 +1,34 @@
+schema_version = 1
+windowing = "wayland"
+gpu = true
+audio = true
+
+[launch]
+executable = "/usr/bin/waterfox"
+
+[network]
+mode = "isolated"
+
+[filesystem]
+read_write = ["~/Downloads"]
+
+[portals]
+grants = ["file_chooser", "file_transfer", "open_uri", "settings", "notification", "screen_cast", "inhibit", "print"]
+
+[dbus.session]
+own = ["org.mozilla.waterfox.*", "org.mpris.MediaPlayer2.firefox.*"]
+talk = ["org.freedesktop.Notifications", "org.freedesktop.FileManager1"]
+
+[desktop]
+generate = true
+shadow_source = true
+source = "/usr/share/applications/waterfox.desktop"
+
+[preset]
+name = "waterfox"
+version = 2
+display_name = "Waterfox"
+summary = "Firefox derivative. Downloads go to ~/Downloads, everything else through the file picker."
+executable_candidates = ["/usr/lib/waterfox/waterfox", "/opt/waterfox/waterfox", "/usr/bin/waterfox-bin"]
+desktop_candidates = ["/usr/share/applications/net.waterfox.waterfox.desktop"]
+uncertain = ["the isolated network mode is this project's choice for browsers rather than something Waterfox asked for, so it cannot reach services on 127.0.0.1", "org.mozilla.waterfox.* follows both the packaging and the Firefox source, and a build that renames it would report a denied name in the launch record"]

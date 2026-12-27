@@ -1,0 +1,21 @@
+[package]
+name = "wrappings-agent"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "wrappings-agent"
+path = "src/main.rs"
+
+[dependencies]
+close_fds = { workspace = true }
+rustix = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

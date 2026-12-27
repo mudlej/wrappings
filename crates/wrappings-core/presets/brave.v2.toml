@@ -1,0 +1,35 @@
+schema_version = 1
+windowing = "wayland"
+gpu = true
+audio = true
+
+[launch]
+executable = "/usr/bin/brave"
+flags = ["--ozone-platform-hint=auto", "--enable-features=WaylandWindowDecorations"]
+
+[network]
+mode = "isolated"
+
+[filesystem]
+read_write = ["~/Downloads"]
+
+[portals]
+grants = ["file_chooser", "file_transfer", "open_uri", "settings", "notification", "screen_cast", "inhibit", "print"]
+
+[dbus.session]
+own = ["org.mpris.MediaPlayer2.brave.*"]
+talk = ["org.freedesktop.Notifications", "org.freedesktop.ScreenSaver", "org.freedesktop.secrets"]
+
+[desktop]
+generate = true
+shadow_source = true
+source = "/usr/share/applications/brave-browser.desktop"
+
+[preset]
+name = "brave"
+version = 2
+display_name = "Brave"
+summary = "Chromium browser. Downloads go to ~/Downloads, everything else through the file picker."
+executable_candidates = ["/usr/bin/brave-browser", "/opt/brave-bin/brave", "/usr/lib/brave-bin/brave"]
+desktop_candidates = ["/usr/share/applications/brave.desktop", "/usr/share/applications/com.brave.Browser.desktop"]
+uncertain = ["the isolated network mode is this project's choice for browsers rather than something Brave asked for, so it cannot reach services on 127.0.0.1", "--ozone-platform-hint=auto is confirmed by production launchers and not in the Chromium source, --ozone-platform=wayland is the confirmed form if a window never appears"]

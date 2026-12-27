@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Three Actions
+Exec=/usr/bin/tool %f
+Actions=one;two;three;
+
+[Desktop Action one]
+Name=One
+Exec=/usr/bin/tool --one %f
+
+[Desktop Action two]
+Name=Two
+
+[Desktop Action unlisted]
+Name=Unlisted
+Exec=/usr/bin/tool --unlisted

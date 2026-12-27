@@ -1,0 +1,47 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+env:
+  WRAPPINGS_REQUIRE_TOOLS: 1
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: The tag matches the version in Cargo.toml
+        run: |
+          version="$(sed -n 's/^version = "\(.*\)"$/\1/p' Cargo.toml | head -n 1)"
+          if [[ "$GITHUB_REF_NAME" != "v$version" ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match version $version in Cargo.toml"
+            exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+      - uses: ./.github/actions/prepare
+      - run: just check
+      - run: just appimage
+      - name: Start the AppImage
+        run: APPIMAGE_EXTRACT_AND_RUN=1 work/dist/wrappings-x86_64.AppImage --version
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd work/dist
+          cat > notes.md <<NOTES
+          Wrappings is still under development. Use it at your own responsibility.
+
+          Download \`wrappings-x86_64.AppImage\`, then:
+
+              chmod +x wrappings-x86_64.AppImage
+              ./wrappings-x86_64.AppImage
+
+          It adds itself to your application menu and offers to install what is missing. You need a 64-bit Intel or AMD computer, a desktop that runs on Wayland, and a distribution from 2024 or newer.
+          NOTES
+          gh release create "$GITHUB_REF_NAME" wrappings-x86_64.AppImage SHA256SUMS \
+            --title "Wrappings $VERSION" --notes-file notes.md --generate-notes --verify-tag

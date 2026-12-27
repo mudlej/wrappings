@@ -1,0 +1,34 @@
+schema_version = 1
+windowing = "wayland"
+gpu = true
+audio = true
+
+[launch]
+executable = "/usr/bin/mullvad-browser"
+
+[network]
+mode = "isolated"
+
+[filesystem]
+read_write = ["~/Downloads"]
+
+[portals]
+grants = ["file_chooser", "file_transfer", "open_uri", "settings", "screen_cast", "inhibit", "print"]
+
+[dbus.session]
+own = ["net.mullvad.mullvadbrowser.*", "org.mpris.MediaPlayer2.firefox.*"]
+talk = ["org.freedesktop.secrets", "org.freedesktop.FileManager1", "org.freedesktop.ScreenSaver"]
+
+[desktop]
+generate = true
+shadow_source = true
+source = "/usr/share/applications/mullvad-browser.desktop"
+
+[preset]
+name = "mullvad-browser"
+version = 3
+display_name = "Mullvad Browser"
+summary = "Firefox derivative. Downloads go to ~/Downloads, everything else through the file picker."
+executable_candidates = ["/opt/mullvad-browser/start-mullvad-browser", "/usr/lib/mullvad-browser/mullvad-browser"]
+desktop_candidates = ["/usr/share/applications/net.mullvad.MullvadBrowser.desktop"]
+uncertain = ["the isolated network mode is this project's choice for browsers rather than something Mullvad Browser asked for, so it cannot reach services on 127.0.0.1"]

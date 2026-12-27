@@ -1,0 +1,20 @@
+abi <abi/4.0>,
+include <tunables/global>
+
+profile wrappings @{HOME}/.local/bin/wrappings{,-agent,-gui} flags=(attach_disconnected,mediate_deleted) {
+  capability,
+  network,
+  unix,
+  dbus,
+  ptrace,
+  signal,
+  mqueue,
+  io_uring,
+  userns,
+  mount,
+  umount,
+  pivot_root,
+  file rwlkm /{**,},
+  /usr/bin/{bwrap,pasta,pasta.avx2} ix,
+  /** pix,
+}

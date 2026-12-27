@@ -1,0 +1,12 @@
+[Desktop Entry]
+# a comment inside the group, left where its author put it
+Type=Application
+Name=Hostile
+Name[de]=Feindlich
+Name[sr]=Непријатељски
+Comment=quotes " and backslashes \\ and a bare percent %% sign
+Exec="/opt/odd programs/tool" --flag "a \\"quoted\\" thing" %%LITERAL %U
+X-Unknown-Key=kept exactly
+Terminal=false
+
+Categories=Utility;
